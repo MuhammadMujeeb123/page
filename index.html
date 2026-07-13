@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monochrome Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">STUDIO.</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#album">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+        <button class="btn-dark">Get Started</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Minimal Design.<br>Maximum Impact.</h1>
+            <p>A beautiful, clean, and responsive landing page template crafted entirely in black and white. Perfect for showcasing your vision cleanly.</p>
+            <div class="hero-buttons">
+                <button class="btn-dark">Learn More</button>
+                <button class="btn-light">Contact Us</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="feature-card">
+            <h3>01 / Responsive</h3>
+            <p>Looks gorgeous on desktop, tablet, and mobile screens seamlessly.</p>
+        </div>
+        <div class="feature-card">
+            <h3>02 / Minimalist</h3>
+            <p>Stripped of unnecessary clutter to keep your users focused on what matters.</p>
+        </div>
+        <div class="feature-card">
+            <h3>03 / Clean Code</h3>
+            <p>Built with pure HTML, CSS, and JavaScript for lightning-fast speeds.</p>
+        </div>
+    </section>
+
+    <section id="album" class="album-section">
+        <h2>Interactive Gallery</h2>
+        <p class="section-subtitle">Click on a thumbnail below to change the main showcase image.</p>
+        
+        <div class="album-container">
+            <div class="main-display">
+                <img id="featured-img" src="https://picsum.photos/id/10/800/500" alt="Featured Showcase">
+            </div>
+            
+            <div class="thumbnails">
+                <img class="thumb active" src="https://picsum.photos/id/10/150/100" data-large="https://picsum.photos/id/10/800/500" alt="Thumbnail 1">
+                <img class="thumb" src="https://picsum.photos/id/28/150/100" data-large="https://picsum.photos/id/28/800/500" alt="Thumbnail 2">
+                <img class="thumb" src="https://picsum.photos/id/42/150/100" data-large="https://picsum.photos/id/42/800/500" alt="Thumbnail 3">
+                <img class="thumb" src="https://picsum.photos/id/48/150/100" data-large="https://picsum.photos/id/48/800/500" alt="Thumbnail 4">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Studio Minimal. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
